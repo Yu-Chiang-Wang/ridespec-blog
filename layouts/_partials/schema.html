@@ -1,0 +1,140 @@
+{{- /*
+  Schema.org JSON-LD injector. Loaded from extend_head.html.
+
+  Emits:
+    - WebSite + Organization (every page)
+    - Article (single posts)
+    - BreadcrumbList (single posts, /posts/, and standalone pages)
+    - FAQPage (if `faq` array in front matter)
+    - ItemList + Product (if `itemlist` array in front matter, for best-X roundups)
+
+  This is the site's ONLY source of structured data — PaperMod's own
+  `templates/schema_json.html` is overridden to emit nothing (see that file for
+  why). Anything new goes here.
+
+  IMPORTANT: each block is built as a dict/slice and emitted with
+  `jsonify | safeJS`. Do NOT inline `{{ x | jsonify }}` inside a <script>
+  tag — content there is in JS context, so Go's html/template re-escapes it
+  and double-quotes every string (e.g. "Title" -> "\"Title\""), breaking rich
+  results. `safeJS` exempts JS-context escaping; `safeHTML` does NOT (it would
+  wrap the whole object as a JS string literal).
+
+  Front matter examples:
+    faq:
+      - q: "GaN 充電器安全嗎？"
+        a: "GaN 充電器經過 BSMI 認證後..."
+    itemlist:
+      - name: "Anker Nano 45W"
+        position: 1
+        brand: "Anker"
+        description: "輕旅行首選"
+        url: "https://s.shopee.tw/LjyaWQFRI"
+*/ -}}
+
+{{- $siteName := .Site.Title -}}
+{{- $siteURL := .Site.BaseURL | strings.TrimRight "/" -}}
+
+{{- /* WebSite + Organization (universal) */ -}}
+{{- $org := dict
+  "@type" "Organization"
+  "@id" (printf "%s/#organization" $siteURL)
+  "name" (site.Params.brandName | default $siteName)
+  "url" (printf "%s/" $siteURL)
+  "logo" (printf "%s/apple-touch-icon.svg" $siteURL)
+  "founder" (dict "@type" "Person" "name" site.Params.founderName "url" (printf "%s/author/" $siteURL) "address" (dict "@type" "PostalAddress" "addressCountry" "TW"))
+  "areaServed" "TW"
+  "sameAs" slice -}}
+{{- $website := dict
+  "@type" "WebSite"
+  "@id" (printf "%s/#website" $siteURL)
+  "url" (printf "%s/" $siteURL)
+  "name" $siteName
+  "description" (.Site.Params.description | default "")
+  "publisher" (dict "@id" (printf "%s/#organization" $siteURL))
+  "inLanguage" "zh-TW" -}}
+{{- $graph := dict "@context" "https://schema.org" "@graph" (slice $website $org) -}}
+<script type="application/ld+json">{{ $graph | jsonify | safeJS }}</script>
+
+{{- /* Article (single posts only) */ -}}
+{{- if and .IsPage (eq .Section "posts") -}}
+{{- $author := .Params.author | default (printf "%s / %s" site.Params.founderName site.Params.brandName) -}}
+{{- $cover := "" -}}
+{{- with .Params.cover -}}
+  {{- with .image -}}
+    {{- $cover = . -}}
+    {{- if not (hasPrefix $cover "http") -}}
+      {{- $cover = printf "%s%s" $siteURL $cover -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $article := dict
+  "@context" "https://schema.org"
+  "@type" "Article"
+  "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink)
+  "headline" .Title
+  "description" (.Params.description | default "")
+  "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00")
+  "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")
+  "author" (dict "@type" "Person" "name" $author "url" (printf "%s/author/" $siteURL))
+  "publisher" (dict "@type" "Organization" "name" (site.Params.brandName | default $siteName) "logo" (dict "@type" "ImageObject" "url" (printf "%s/apple-touch-icon.svg" $siteURL)))
+  "inLanguage" "zh-TW" -}}
+{{- with $cover }}{{ $article = merge $article (dict "image" .) }}{{ end -}}
+<script type="application/ld+json">{{ $article | jsonify | safeJS }}</script>
+{{- end -}}
+
+{{- /* BreadcrumbList. One trail per page kind, always rooted at the homepage —
+       the theme version this replaced derived crumbs from URL segments, which
+       gave posts a rootless 2-level trail and left /posts/ and the standalone
+       pages with a single self-referential item. Home and taxonomy/term lists
+       get no crumb on purpose.
+
+       Labels are pulled from the same sources PaperMod's *visible* breadcrumb
+       uses (`_partials/breadcrumbs.html`): `i18n "home"` for the root and the
+       section page's own .Title for /posts/. Google expects the structured
+       trail to match the one on screen, so don't hardcode these — renaming
+       content/posts/_index.md should move both together. */ -}}
+{{- $home := dict "name" (i18n "home" | default "首頁") "url" (printf "%s/" $siteURL) -}}
+{{- $posts := dict "name" "評測文章" "url" (printf "%s/posts/" $siteURL) -}}
+{{- with site.GetPage "/posts" -}}
+  {{- $posts = dict "name" .Title "url" .Permalink -}}
+{{- end -}}
+{{- $trail := slice -}}
+{{- if and (eq .Kind "page") (eq .Section "posts") -}}
+  {{- $trail = slice $home $posts (dict "name" .Title "url" .Permalink) -}}
+{{- else if and (eq .Kind "section") (eq .Section "posts") -}}
+  {{- $trail = slice $home $posts -}}
+{{- else if and (eq .Kind "page") (eq .Section "") -}}
+  {{- /* standalone pages: /about/, /links/, /privacy-policy/, ... */ -}}
+  {{- $trail = slice $home (dict "name" .Title "url" .Permalink) -}}
+{{- end -}}
+{{- with $trail -}}
+{{- $items := slice -}}
+{{- range $i, $c := . -}}
+  {{- $items = $items | append (dict "@type" "ListItem" "position" (add $i 1) "name" $c.name "item" $c.url) -}}
+{{- end -}}
+{{- $crumb := dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items -}}
+<script type="application/ld+json">{{ $crumb | jsonify | safeJS }}</script>
+{{- end -}}
+
+{{- /* FAQPage (when front matter has `faq:`) */ -}}
+{{- with .Params.faq -}}
+{{- $items := slice -}}
+{{- range . -}}
+  {{- $items = $items | append (dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" .a)) -}}
+{{- end -}}
+{{- $faq := dict "@context" "https://schema.org" "@type" "FAQPage" "mainEntity" $items -}}
+<script type="application/ld+json">{{ $faq | jsonify | safeJS }}</script>
+{{- end -}}
+
+{{- /* ItemList for roundups (when front matter has `itemlist:`) */ -}}
+{{- with .Params.itemlist -}}
+{{- $items := slice -}}
+{{- range $i, $it := . -}}
+  {{- $thing := dict "@type" "Thing" "name" $it.name -}}
+  {{- with $it.description }}{{ $thing = merge $thing (dict "description" .) }}{{ end -}}
+  {{- with $it.url }}{{ $thing = merge $thing (dict "url" .) }}{{ end -}}
+  {{- $items = $items | append (dict "@type" "ListItem" "position" (default (add $i 1) $it.position) "item" $thing) -}}
+{{- end -}}
+{{- $list := dict "@context" "https://schema.org" "@type" "ItemList" "itemListElement" $items -}}
+<script type="application/ld+json">{{ $list | jsonify | safeJS }}</script>
+{{- end -}}

@@ -1,0 +1,60 @@
+baseURL = "https://moto.yu-chiang.me/"
+languageCode = "zh-tw"
+title = "RideSpec｜騎規・機車騎士配件規格整理"
+theme = "PaperMod"
+defaultContentLanguage = "zh-tw"
+enableRobotsTXT = true
+googleAnalytics = "G-T9NWRL18P0"
+
+[params]
+  author = "RideSpec"
+  brandName = "RideSpec"
+  founderName = "王侑強"
+  contactEmail = "jonathanwang1103@gmail.com"
+  description = "把安全帽藍牙耳機、機車行車記錄器、手機架的官方規格與相容性整理清楚，幫你在買之前做完功課。"
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+  ShowAuthor = true
+
+  # Email 訂閱（Supabase）：留空＝頁尾不顯示訂閱區
+  supabaseUrl = ""
+  supabaseAnonKey = ""
+
+  [params.assets]
+    favicon = "/favicon.svg"
+    favicon16x16 = "/favicon.svg"
+    favicon32x32 = "/favicon.svg"
+    apple_touch_icon = "/apple-touch-icon.svg"
+    safari_pinned_tab = "/favicon.svg"
+
+  [params.label]
+    iconSVG = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="32" height="32"><rect width="256" height="256" rx="40" fill="#1E1F24"/><text x="128" y="128" dy=".35em" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="160" font-weight="700" fill="#E8772E">R</text></svg>'''
+
+  [params.homeInfoParams]
+    Title = "RideSpec 騎規 🏍️"
+    Content = "藍牙耳機跨品牌對講、行車記錄器規格、手機架相容車種——只整理官方資料，不寫實測心得。"
+
+[menu]
+  [[menu.main]]
+    identifier = "about"
+    name = "關於"
+    url = "/about/"
+    weight = 10
+  [[menu.main]]
+    identifier = "author"
+    name = "作者"
+    url = "/author/"
+    weight = 15
+  [[menu.main]]
+    identifier = "posts"
+    name = "文章"
+    url = "/posts/"
+    weight = 20
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
