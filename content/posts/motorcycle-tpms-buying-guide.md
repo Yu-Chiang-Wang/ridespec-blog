@@ -1,7 +1,7 @@
 +++
 date = '2026-11-29T08:00:00+08:00'
 lastmod = '2026-11-29T08:00:00+08:00'
-draft = true
+draft = false
 title = '機車胎壓偵測器怎麼選？胎內式 vs 胎外式、供電方式與 NCC 認證查法整理'
 description = '機車胎壓偵測器選購重點整理：胎內式和胎外式差在哪、主機接電還是看手機 App、感測器電池多久換，以及怎麼用 NCC 型式認證查詢確認是合格品。'
 slug = 'motorcycle-tpms-buying-guide'

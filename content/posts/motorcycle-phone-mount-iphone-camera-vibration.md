@@ -1,7 +1,7 @@
 +++
 date = '2026-11-29T08:00:00+08:00'
 lastmod = '2026-11-29T08:00:00+08:00'
-draft = true
+draft = false
 title = '機車手機架會震壞 iPhone 相機嗎？Apple 官方說明、受影響機型與減震支架整理'
 description = '整理 Apple 官方支援文件對機車震動與 iPhone 相機的說明：哪些機型有 OIS 與閉路式自動對焦、速克達和重機的差別，以及 Quad Lock、Peak Design 減震設計的官方說法。'
 slug = 'motorcycle-phone-mount-iphone-camera-vibration'

@@ -1,7 +1,7 @@
 +++
 date = '2026-11-29T08:00:00+08:00'
 lastmod = '2026-11-29T08:00:00+08:00'
-draft = true
+draft = false
 title = '不同品牌的安全帽藍牙耳機可以對講嗎？SENA、Cardo、id221 官方說法與限制整理'
 description = '跨品牌安全帽藍牙耳機對講怎麼配對、有哪些限制？整理 SENA、Cardo、id221 官方說明：一邊用通用對講配對、另一邊用手機配對，Mesh 網狀對講不能跨品牌。'
 slug = 'helmet-intercom-cross-brand-pairing'
