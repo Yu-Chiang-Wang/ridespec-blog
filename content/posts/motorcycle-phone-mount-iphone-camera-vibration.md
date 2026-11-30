@@ -19,7 +19,7 @@ categories = ['手機架']
 - **高馬力、高排氣量的重型機車**：Apple 建議**不要**把 iPhone 架在這類車上。
 - **低排氣量或電動機車**（台灣常見的速克達屬於這一類）：震幅相對較低，但 Apple 仍建議使用**減震支架或三軸穩定器**，並避免經常長時間使用。
 
-以下是 Apple 原文重點、受影響機型對照，以及兩個常見減震支架品牌的官方說法。本文只整理官方公開資料，沒有做實機測試。
+以下是 Apple 原文重點、受影響機型對照，以及三個減震支架品牌的官方說法。本文只整理官方公開資料，沒有做實機測試。
 
 ## Apple 官方怎麼說
 
@@ -56,21 +56,27 @@ categories = ['手機架']
 | 避免經常長時間使用 | 不需要導航時，手機收進車廂或口袋，不要整趟都架在車頭 |
 | 重機不建議架 iPhone | 重機騎士改用機車專用導航機，或騎士專用的安全帽藍牙耳機聽語音導航 |
 
-## 減震支架：兩個品牌的官方說法
+## 減震支架：三個品牌的官方說法
 
-市面上標示「減震」的支架很多，但大多數沒有公布任何數據。下面只列官網有明確說明減震設計的品牌：
+市面上標示「減震」的支架很多，但大多數沒有公布任何數據。下面只列官網有明確說明減震設計的品牌，其中 GAME SPACE 是台灣的機車零件品牌：
 
 | 品牌／產品 | 減震設計 | 官方公布的數據 | 來源 |
 |---|---|---|---|
 | Quad Lock Vibration Dampener | 另購的配件，裝在 Quad Lock 機車支架上；官方描述為「雙底座懸吊系統」搭配矽膠墊圈 | 官方宣稱可減少機車產生的高頻震動「超過 90%」；測試條件只寫與震動領域的工程師合作，加上 500 多位車主的實際使用測試 | [Quad Lock 官網](https://www.quadlockcase.com/blogs/news/introducing-the-vibration-dampener) |
 | Peak Design Motorcycle Bar Mount | 機車支架本身內建震動隔離器（vibration isolator） | 官網沒有公布減震百分比，只說經過數千英里、多種路面的道路測試 | [Peak Design 官網](https://www.peakdesign.com/products/motorcycle-bar-mount) |
+| GAME SPACE GripX 快拆手機架 | 內建，官網描述為「帶有減震模板」，球頭另有「緩震功能」；材質為 304 不鏽鋼、鋁合金、PA66 尼龍、矽膠。左右夾臂加底托盤固定（非八爪），有快拆鍵；分 Y 型（後照鏡版）和 U 型（把手版）；適用 4.7～7 吋手機，含殼寬 6.5～9.2 cm、長 12.5～20 cm、厚度最多 1.5 cm | 官網沒有公布減震百分比或測試數據 | [GAME SPACE 官網](https://gamespace.tw/item/pd69e6eb1a41bc5) |
 
 兩點提醒：
 
 - **「90%」是 Quad Lock 自己公布的數字**，沒有第三方驗證，也沒有說明是在哪個頻率範圍量的。
+- GAME SPACE 的「減震模板」「緩震功能」是品牌自己的描述，官網沒有公布減震數據，也沒有第三方驗證。
 - Apple 的文件**沒有**指定或認證任何品牌的減震支架。哪一款支架能把震動降到「安全」範圍，目前沒有公開標準可以判斷。
 
-<!-- 待補：台灣蝦皮可買到、且官方頁面有寫減震結構的平價款（批量匯出後確認對店再列）。查不到官方減震說明的就不列 -->
+<!-- 待補：台灣蝦皮可買到、且官方頁面有寫減震結構的平價款（批量匯出後確認對店再列）。查不到官方減震說明的就不列
+     11-30：GAME SPACE GripX 已依品牌官網補入上表。
+     11-30：OUTERSTORM 八爪減震防盜機車手機架 查無官方規格（蝦皮頁需登入無法讀取、查無品牌官網；momo 頁只有標題與「高彈橡膠減震系統」一句、賣家身分未確認），不列。「吸收 90% 震動」仍只見於第三方文章，不可引用。 -->
+<!-- 待使用者產生分潤連結：GAME SPACE GripX 快拆型減震手機架 https://shopee.tw/product/39118050/28232340827，Sub_id1=moto、Sub_id2=mountvib -->
+<!-- 待使用者產生分潤連結：OUTERSTORM 八爪減震防盜機車手機架 https://shopee.tw/product/283055426/40072479064，Sub_id1=moto、Sub_id2=mountvib（官方規格未查到，暫不放進文章） -->
 
 ## 常見問題
 
@@ -93,5 +99,6 @@ Apple 把兩者並列為建議做法，沒有比較哪一個效果較好。三�
 - Apple 支援：[暴露在高馬力重型機車引擎等所產生的震動中，可能會影響 iPhone 相機效能](https://support.apple.com/zh-tw/102175)
 - Quad Lock：[Introducing the Vibration Dampener](https://www.quadlockcase.com/blogs/news/introducing-the-vibration-dampener)
 - Peak Design：[Motorcycle Bar Mount](https://www.peakdesign.com/products/motorcycle-bar-mount)
+- GAME SPACE：[GripX 快拆手機架](https://gamespace.tw/item/pd69e6eb1a41bc5)
 
-以上資料查證日期：2026-11-29。
+以上資料查證日期：2026-11-29（GAME SPACE 為 2026-11-30）。

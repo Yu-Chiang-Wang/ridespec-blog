@@ -33,31 +33,34 @@ categories = ['胎壓偵測器']
 
 「胎內式要拆輪胎並做動平衡、胎外式可以自行安裝」這點，出自獵豹胎壓台灣代理歐視達的[官方說明](https://aurostars.com.tw/%E9%96%8B%E7%AE%B1%E6%96%87-%E7%8D%B5%E8%B1%B9%E6%A9%9F%E8%BB%8A%E8%83%8E%E5%A3%93-%E4%BA%8C%E4%BB%A3%E6%A9%9F%E8%BB%8A%E8%83%8E%E5%A3%93%E5%81%B5%E6%B8%AC%E5%99%A8-%E8%83%8E%E5%A4%96%E5%BC%8F)。
 
-## 兩款的官方規格
+## 三款的官方規格
 
 這裡只列官方公開資料比較完整的款式。表格裡的「—」代表官方資料沒寫，不代表沒有這個功能。
 
-| | PAPAGO TireSafe M20E | 獵豹 TireOne Plus（二代） |
-|---|---|---|
-| 類型 | 胎外式 | 有胎外式、胎內式兩種版本 |
-| 顯示方式 | 藍牙，手機 App 顯示 | 主機螢幕，搭配蜂鳴警報 |
-| 主機供電 | 不需要主機 | 主機工作電壓 9～16V，接機車電源 |
-| 監測項目 | 胎壓、胎溫 | 胎壓、胎溫、電瓶電壓 |
-| 感測器重量 | 9.5g | — |
-| 感測器電池 | — | 胎外式用 CR1632 鈕扣電池，有效壽命約一年 |
-| 防水 | IP67 防塵防水 | 主機為「生活防水」設計 |
-| 胎壓監控範圍 | — | 0～65 PSI（0～4.5 Bar） |
-| 警報條件 | — | 超過設定胎壓 ±25% 時警報 |
-| 發射頻率 | — | 433.92 MHz |
-| 官方標示的 NCC 審驗號碼 | 官網未列 | CCAH14LP2140T4 |
-| 來源 | [PAPAGO 官網](https://www.papagoinc.com/Products/TireSensor/M20E.aspx?pid=231)、[PAPAGO 官方粉專](https://www.facebook.com/twpapagoinc/posts/-%E6%96%B0%E5%93%81%E4%B8%8A%E5%B8%82papago-tiresafe-m20e-%E8%83%8E%E5%A4%96%E5%BC%8F%E8%97%8D%E7%89%99%E6%A9%9F%E8%BB%8A%E8%83%8E%E5%A3%93%E5%81%B5%E6%B8%AC%E5%99%A8%EF%B8%8F-%E9%A8%8E%E5%BE%97%E7%9B%A1%E8%88%88%E4%B9%9F%E8%A6%81%E9%9A%A8%E6%99%82%E6%8E%8C%E6%8F%A1%E8%BC%AA%E8%83%8E%E7%8B%80%E6%85%8B%E9%80%8F%E9%81%8E%E6%89%8B%E6%A9%9F-app-%E5%8D%B3%E6%99%82%E5%90%8C%E6%AD%A5%E8%83%8E%E5%A3%93%E8%88%87%E8%83%8E%E6%BA%AB%E9%81%87%E5%88%B0%E6%95%B8%E5%80%BC%E7%95%B0%E5%B8%B8%E7%AB%8B%E5%8D%B3/122139472221099011/) | [歐視達官網](https://aurostars.com.tw/product/no-4423%E4%BA%8C%E4%BB%A3-%E9%9B%BB%E5%A3%93-%E8%83%8E%E5%A3%93-%E8%83%8E%E6%BA%AB-%E7%8D%B5%E8%B1%B9%E6%A9%9F%E8%BB%8A%E4%B8%89%E5%90%88%E4%B8%80%E8%83%8E%E5%A4%96%E5%BC%8F%E8%83%8E%E5%A3%93-ti)、[使用說明書](https://aurostarsproducts.wordpress.com/wp-content/uploads/2021/05/tireoneplus_user_manual.pdf) |
+| | PAPAGO TireSafe M20E | 獵豹 TireOne Plus（二代） | 智炫 TWS801 |
+|---|---|---|---|
+| 類型 | 胎外式 | 有胎外式、胎內式兩種版本 | 有胎外式、胎內式兩種版本 |
+| 顯示方式 | 藍牙，手機 App 顯示 | 主機螢幕，搭配蜂鳴警報 | 主機螢幕（壓力、時間、溫度三色顯示），頂部警示燈異常時閃爍 |
+| 主機供電 | 不需要主機 | 主機工作電壓 9～16V，接機車電源 | 主機有充電孔，沒電可用充電線充電（太陽能輔助充電是同系列 TWS802 太陽能款） |
+| 監測項目 | 胎壓、胎溫 | 胎壓、胎溫、電瓶電壓 | 胎壓、胎溫 |
+| 感測器重量 | 9.5g | — | — |
+| 感測器電池 | — | 胎外式用 CR1632 鈕扣電池，有效壽命約一年 | 電池壽命 1～2 年（電池型號官方未標示） |
+| 防水 | IP67 防塵防水 | 主機為「生活防水」設計 | 感應器 IPX7 防水 |
+| 胎壓監控範圍 | — | 0～65 PSI（0～4.5 Bar） | 0～8 Bar（116 PSI），精度 ±0.1 Bar |
+| 警報條件 | — | 超過設定胎壓 ±25% 時警報 | 前後輪可分開設定警報值；一分鐘內胎壓下降 3 PSI 會發出漏氣警報 |
+| 發射頻率 | — | 433.92 MHz | 433.92 MHz |
+| 官方標示的 NCC 審驗號碼 | 官網未列 | CCAH14LP2140T4 | CCAH19LP1580T2 |
+| 來源 | [PAPAGO 官網](https://www.papagoinc.com/Products/TireSensor/M20E.aspx?pid=231)、[PAPAGO 官方粉專](https://www.facebook.com/twpapagoinc/posts/-%E6%96%B0%E5%93%81%E4%B8%8A%E5%B8%82papago-tiresafe-m20e-%E8%83%8E%E5%A4%96%E5%BC%8F%E8%97%8D%E7%89%99%E6%A9%9F%E8%BB%8A%E8%83%8E%E5%A3%93%E5%81%B5%E6%B8%AC%E5%99%A8%EF%B8%8F-%E9%A8%8E%E5%BE%97%E7%9B%A1%E8%88%88%E4%B9%9F%E8%A6%81%E9%9A%A8%E6%99%82%E6%8E%8C%E6%8F%A1%E8%BC%AA%E8%83%8E%E7%8B%80%E6%85%8B%E9%80%8F%E9%81%8E%E6%89%8B%E6%A9%9F-app-%E5%8D%B3%E6%99%82%E5%90%8C%E6%AD%A5%E8%83%8E%E5%A3%93%E8%88%87%E8%83%8E%E6%BA%AB%E9%81%87%E5%88%B0%E6%95%B8%E5%80%BC%E7%95%B0%E5%B8%B8%E7%AB%8B%E5%8D%B3/122139472221099011/) | [歐視達官網](https://aurostars.com.tw/product/no-4423%E4%BA%8C%E4%BB%A3-%E9%9B%BB%E5%A3%93-%E8%83%8E%E5%A3%93-%E8%83%8E%E6%BA%AB-%E7%8D%B5%E8%B1%B9%E6%A9%9F%E8%BB%8A%E4%B8%89%E5%90%88%E4%B8%80%E8%83%8E%E5%A4%96%E5%BC%8F%E8%83%8E%E5%A3%93-ti)、[使用說明書](https://aurostarsproducts.wordpress.com/wp-content/uploads/2021/05/tireoneplus_user_manual.pdf) | [寶carcar（智炫台灣總代理）官方商店](https://ocv4i2.my1shop.com/products/%E6%99%BA%E7%82%AB%E6%91%A9%E6%89%98%E8%BB%8A%E8%83%8E%E5%A3%93%E5%81%B5%E6%B8%AC%E5%99%A8%E5%A4%AA%E9%99%BD%E8%83%BD%E8%83%8E%E5%A3%93%E5%81%B5%E6%B8%AC%E5%99%A8) |
 
-兩個說明書裡容易忽略的細節：
+幾個官方資料裡容易忽略的細節：
 
 - 獵豹的說明書寫到，**時速約 20 公里以上**感測器才開始運作。剛發動、還沒騎動時，螢幕顯示的是上次停車時的紀錄。
 - 獵豹的說明書也寫到，感測器在安裝或使用中**遺失，不在保固範圍內**。胎外式感測器露在外面，選購時可以留意有沒有防盜設計。
+- 智炫的官方頁面寫到每個產品有流水號、可登入品牌保固，但**沒有寫保固期間**；購買前可以先向賣場確認。
 
-<!-- 待補：其他有官方規格的款式（凱佑 CAREUD、橙的電子等），查到官網規格與 NCC 號碼再加；查不到官方資料的不列 -->
+<!-- 待補：其他有官方規格的款式（凱佑 CAREUD、橙的電子等），查到官網規格與 NCC 號碼再加；查不到官方資料的不列
+     11-30：智炫 TWS801 已依台灣總代理寶carcar 官方商店頁補入（NCC CCAH19LP1580T2 已在原頁核對）。保固期間：蝦皮搜尋摘要寫 6 個月、智炫 FB 粉專寫一年，兩者衝突且官方商店頁未標示 → 不寫。 -->
+<!-- 待使用者產生分潤連結：智炫 TWS801 機車胎壓偵測器 https://shopee.tw/product/93756868/12971123451，Sub_id1=moto、Sub_id2=tpms -->
 
 ## 怎麼確認是 NCC 合格品
 
@@ -79,7 +82,7 @@ NCC 在 2025 年 2 月的[新聞稿](https://www.ncc.gov.tw/chncc/app/data/view?
 
 ### 感測器電池多久要換？
 
-依獵豹的說明書，胎外式的 CR1632 鈕扣電池有效壽命約一年，實際會有差異。PAPAGO M20E 的官方頁面沒有寫明電池壽命。
+依獵豹的說明書，胎外式的 CR1632 鈕扣電池有效壽命約一年，實際會有差異。智炫的官方頁面寫電池壽命 1～2 年。PAPAGO M20E 的官方頁面沒有寫明電池壽命。
 
 ### 買了胎壓偵測器，還需要自己檢查胎壓嗎？
 
@@ -93,4 +96,6 @@ NCC 在 2025 年 2 月的[新聞稿](https://www.ncc.gov.tw/chncc/app/data/view?
 - PAPAGO：[TireSafe M20E 產品頁](https://www.papagoinc.com/Products/TireSensor/M20E.aspx?pid=231)、[官方粉專新品公告](https://www.facebook.com/twpapagoinc/posts/-%E6%96%B0%E5%93%81%E4%B8%8A%E5%B8%82papago-tiresafe-m20e-%E8%83%8E%E5%A4%96%E5%BC%8F%E8%97%8D%E7%89%99%E6%A9%9F%E8%BB%8A%E8%83%8E%E5%A3%93%E5%81%B5%E6%B8%AC%E5%99%A8%EF%B8%8F-%E9%A8%8E%E5%BE%97%E7%9B%A1%E8%88%88%E4%B9%9F%E8%A6%81%E9%9A%A8%E6%99%82%E6%8E%8C%E6%8F%A1%E8%BC%AA%E8%83%8E%E7%8B%80%E6%85%8B%E9%80%8F%E9%81%8E%E6%89%8B%E6%A9%9F-app-%E5%8D%B3%E6%99%82%E5%90%8C%E6%AD%A5%E8%83%8E%E5%A3%93%E8%88%87%E8%83%8E%E6%BA%AB%E9%81%87%E5%88%B0%E6%95%B8%E5%80%BC%E7%95%B0%E5%B8%B8%E7%AB%8B%E5%8D%B3/122139472221099011/)
 - 歐視達（獵豹胎壓）：[TireOne Plus 產品頁](https://aurostars.com.tw/product/no-4423%E4%BA%8C%E4%BB%A3-%E9%9B%BB%E5%A3%93-%E8%83%8E%E5%A3%93-%E8%83%8E%E6%BA%AB-%E7%8D%B5%E8%B1%B9%E6%A9%9F%E8%BB%8A%E4%B8%89%E5%90%88%E4%B8%80%E8%83%8E%E5%A4%96%E5%BC%8F%E8%83%8E%E5%A3%93-ti)、[使用說明書 PDF](https://aurostarsproducts.wordpress.com/wp-content/uploads/2021/05/tireoneplus_user_manual.pdf)、[安裝說明](https://aurostars.com.tw/%E9%96%8B%E7%AE%B1%E6%96%87-%E7%8D%B5%E8%B1%B9%E6%A9%9F%E8%BB%8A%E8%83%8E%E5%A3%93-%E4%BA%8C%E4%BB%A3%E6%A9%9F%E8%BB%8A%E8%83%8E%E5%A3%93%E5%81%B5%E6%B8%AC%E5%99%A8-%E8%83%8E%E5%A4%96%E5%BC%8F)
 
-以上資料查證日期：2026-11-29。
+- 寶carcar（智炫台灣總代理）：[智炫摩托車胎壓偵測器 TWS801／TWS802 產品頁](https://ocv4i2.my1shop.com/products/%E6%99%BA%E7%82%AB%E6%91%A9%E6%89%98%E8%BB%8A%E8%83%8E%E5%A3%93%E5%81%B5%E6%B8%AC%E5%99%A8%E5%A4%AA%E9%99%BD%E8%83%BD%E8%83%8E%E5%A3%93%E5%81%B5%E6%B8%AC%E5%99%A8)
+
+以上資料查證日期：2026-11-29（智炫為 2026-11-30）。
