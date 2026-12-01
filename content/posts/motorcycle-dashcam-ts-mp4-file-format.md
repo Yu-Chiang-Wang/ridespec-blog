@@ -12,7 +12,7 @@ categories = ['行車記錄器']
 > 本文含分潤連結，如您透過連結完成購買，作者將獲得分潤回饋，實際售價與一般購買相同。
 
 <!-- 寫作規則：規格只引官方來源並附連結；不寫「最佳」斷言；不標星等；不宣稱實測；不保證「看得清車牌」。
-     分潤連結待使用者於蝦皮後台產生後再補；Sub_id1=moto、Sub_id2=dashcam -->
+     分潤連結 2026-12-02 已補（皆已驗證帶 moto-dashcam）；Sub_id1=moto、Sub_id2=dashcam -->
 
 **先講結論**：
 
@@ -52,14 +52,10 @@ categories = ['行車記錄器']
 | 記憶卡 | micro SD，限 U3 或 V30 以上，最大 256GB | U1（Class 10）以上，最大 256GB；全系列不支援 SanDisk | — | 支援 128GB |
 | 保固 | — | 主機 1 年 | — | — |
 | 官方標示的認證號碼 | — | — | BSMI R3A199、NCC CCAM25LP1200T6 | — |
-| 2026-11-29 蝦皮售價（會變動） | NT$6,988 | NT$5,980 | NT$2,990 | NT$2,511 |
-| 購買連結 | | | | |
+| 2026-12-02 蝦皮售價（會變動） | NT$7,988 | NT$5,980 | NT$2,611 | NT$2,512 |
+| 購買連結 | [蝦皮（Mio 官方旗艦館）](https://s.shopee.tw/8AY67kaDd0) | [蝦皮（歐達數位，寶麗萊授權服務中心）](https://s.shopee.tw/70M8jen4Zz) | [蝦皮（MUFU 官方旗艦店）](https://s.shopee.tw/qlVOMdiKQ) | [蝦皮（LOOKING 官方直營）](https://s.shopee.tw/1LhlzJWsUL) |
 | 來源 | [Mio 官網](https://www.mio.com/tw/mivue-m820pro) | [聯鎧電子（台灣代理）官網](https://pernis.com.tw/products/polaroid-ms283wgs-motorcycle-dashcam) | [MUFU 官網](https://www.mufu.com.tw/products/mufu-moto-cam-v40s-black) | [錄得清官網](https://zh-tw.lookingtaiwan.com/db5s)、[官方商店](https://shop.lookingtaiwan.com/pages/db5s) |
 
-<!-- 待使用者產生分潤連結：Mio MiVue M820 Pro（Mio 官方旗艦館，分潤率 19%）https://shopee.tw/product/1320927625/54500584977，Sub_id1=moto、Sub_id2=dashcam -->
-<!-- 待使用者產生分潤連結：Polaroid MS283WGS（歐達騎士部品，寶麗萊／星易科技／Mio 授權服務中心，分潤率 19%）https://shopee.tw/product/12006596/7759819148，Sub_id1=moto、Sub_id2=dashcam -->
-<!-- 待使用者產生分潤連結：MUFU V40S 極光機（SZ SHOP，分潤率 12%；是否為授權經銷未確認，產連結前請確認）https://shopee.tw/product/52484560/55706232210，Sub_id1=moto、Sub_id2=dashcam -->
-<!-- 待使用者產生分潤連結：LOOKING DB-5s（LOOKING 行車記錄器 官方直營，分潤率 1%）https://shopee.tw/product/16245560/2354947844，Sub_id1=moto、Sub_id2=dashcam -->
 <!-- 待補：Philo 飛樂 M96（官網 philo.com.tw/product/m96 12-01 抓取顯示錯誤頁，查不到官方規格 → 不列） -->
 
 幾個官方資料裡容易忽略的細節：
@@ -103,6 +99,6 @@ categories = ['行車記錄器']
 - Mio：[MiVue M820 Pro 產品頁](https://www.mio.com/tw/mivue-m820pro)
 - MUFU（幕府移動科技）：[V40S 極光機產品頁](https://www.mufu.com.tw/products/mufu-moto-cam-v40s-black)
 - LOOKING 錄得清：[DB-5s 品牌官網產品頁](https://zh-tw.lookingtaiwan.com/db5s)、[DB-5s 官方商店頁](https://shop.lookingtaiwan.com/pages/db5s)
-- 售價：蝦皮聯盟批量匯出（2026-11-29），實際售價以賣場為準
+- 售價：蝦皮聯盟批量匯出（2026-12-02），實際售價以賣場為準
 
 以上資料查證日期：2026-12-01。
