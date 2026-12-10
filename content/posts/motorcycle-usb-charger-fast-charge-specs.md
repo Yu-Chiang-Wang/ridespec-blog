@@ -12,7 +12,7 @@ categories = ['充電']
 > 本文含分潤連結，如您透過連結完成購買，作者將獲得分潤回饋，實際售價與一般購買相同。
 
 <!-- 寫作規則：規格只引官方來源並附連結；不寫「最佳」斷言；不標星等；不宣稱實測；品牌行銷數字標「品牌自稱」。
-     Sub_id1=moto、Sub_id2=usbcharger。分潤連結待使用者從蝦皮聯盟後台批量匯出後補上。 -->
+     Sub_id1=moto、Sub_id2=usbcharger。2026-12-10 補 2 條連結（皆已驗證帶 moto-usbcharger）。 -->
 
 **先講結論**：
 
@@ -52,13 +52,11 @@ categories = ['充電']
 | 認證 | BSMI（R51441） | BSMI（R51441） | — | — |
 | 保固 | — | 一年 | — | 官方賣場公告「產品享一年保固」 |
 | 官方售價（會變動） | — | — | 官網 NT$990（2026-12-08） | 建議售價 NT$1,580（官方賣場，2026-12-08） |
-| 購買連結 | — | — | — | — |
+| 2026-12-10 蝦皮售價（會變動） | — | NT$890 | — | NT$1,580 |
+| 購買連結 | — | [蝦皮（PX大通官方）](https://s.shopee.tw/1W1Pr2WfXt) | — | [蝦皮（電利得 dreder 品牌賣場）](https://s.shopee.tw/907Qmp47KY) |
 | 來源 | [大通官網](https://www.px.com.tw/zh-tw/products/MP3611S) | [大通官網 MP4811S](https://www.px.com.tw/zh-tw/products/MP4811S)、[MP4811Y](https://www.px.com.tw/zh-tw/products/MP4811Y) | [機車小U官網](https://www.guc.tw/index.php?route=product/product&product_id=3502) | [電利得露天官方賣場](https://www.ruten.com.tw/item/22401534168152/) |
 
-<!-- 待使用者產生分潤連結：大通 MP3611S（蝦皮搜尋型號，優先 PX 大通官方店），Sub_id1=moto、Sub_id2=usbcharger -->
-<!-- 待使用者產生分潤連結：大通 MP4811S、MP4811Y（蝦皮搜尋型號，優先 PX 大通官方店），Sub_id1=moto、Sub_id2=usbcharger -->
-<!-- 待使用者產生分潤連結：機車小U Q3魚雷（蝦皮搜尋「機車小U Q3魚雷」，優先品牌官方賣場），Sub_id1=moto、Sub_id2=usbcharger -->
-<!-- 待使用者產生分潤連結：電利得 45W TYPE C（蝦皮品牌賣場 https://shopee.tw/dreder），Sub_id1=moto、Sub_id2=usbcharger -->
+<!-- 2026-12-10 批量匯出：MP3611S、機車小U Q3 魚雷在蝦皮只有一般賣場（皆 1%、非品牌官方或授權身分未確認）→ 不放連結。PX大通官方店若上架 MP3611S 再補。 -->
 <!-- 電利得 45W 的協議、輸入電壓、防水等級：官方賣場商品頁的文字只有商品名與建議售價，其餘規格在圖片裡、蝦皮頁需登入 → 查證日未能逐字核對，表格填「—」。 -->
 
 幾個官方資料裡容易忽略的細節：
@@ -100,5 +98,6 @@ categories = ['充電']
 - PX 大通：[MP3611S 產品頁](https://www.px.com.tw/zh-tw/products/MP3611S)、[MP4811S 產品頁](https://www.px.com.tw/zh-tw/products/MP4811S)、[MP4811Y 產品頁](https://www.px.com.tw/zh-tw/products/MP4811Y)
 - 機車小U：[Q3 魚雷 USB 產品頁（官網）](https://www.guc.tw/index.php?route=product/product&product_id=3502)
 - 電利得 dreder：[露天官方賣場 45W TYPE C 商品頁](https://www.ruten.com.tw/item/22401534168152/)
+- 蝦皮售價：蝦皮聯盟批量匯出（2026-12-10），實際售價以賣場為準
 
 以上資料查證日期：2026-12-08。
