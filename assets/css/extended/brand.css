@@ -1,6 +1,6 @@
 /* ============================================================
-   RideSpec 品牌色雜誌風樣式系統
-   品牌色：深藍 #1E1F24 ｜ 米白 #F4F3EF ｜ 橘 #E8772E
+   RideSpec 樣式系統（2026-12-11 方案 C：通勤路上風）
+   柏油黑 #1C1F24 ｜ 水泥白 #F6F4EE ｜ 警示橘 #E8772E ｜ 標線黃 #FFC627
    覆寫 PaperMod 預設變數，套用於全站。
    ============================================================ */
 
@@ -12,9 +12,12 @@
 
   /* 強調色衍生 */
   --accent: #E8772E;
-  --accent-hover: #E85A12;
-  --accent-soft: rgba(255, 107, 31, 0.10);
-  --accent-ring: rgba(255, 107, 31, 0.30);
+  --accent-ink: #B4500C;     /* 白底上的連結字色（對比 ≥ 4.5:1）*/
+  --accent-hover: #8F3E07;
+  --accent-soft: rgba(232, 119, 46, 0.10);
+  --accent-ring: rgba(232, 119, 46, 0.35);
+  --lane: #FFC627;           /* 道路標線黃 */
+  --asphalt: #1C1F24;
 
   /* 字體 */
   --font-sans: "Sora", -apple-system, BlinkMacSystemFont, "Segoe UI",
@@ -31,39 +34,33 @@
 
 /* ---- 淺色（預設）：暖米白雜誌底 ---- */
 :root {
-  --theme: #FFFDF9;          /* 內文頁底 / 卡片底基準 */
-  --entry: #FFFFFF;          /* 卡片底（純白浮在米白上）*/
-  --primary: #1B2A3A;        /* 主文字：深藍灰 */
-  --secondary: #6B7585;      /* 次要文字 */
-  --tertiary: #DED8CC;       /* 邊框強調 / 分隔 */
-  --content: #2C3A48;        /* 內文正文 */
-  --code-bg: #F1ECE2;        /* 行內 code / TOC 底 */
-  --border: #E9E2D6;         /* 邊框（暖色）*/
-  --border: #EAE3D6;
+  --theme: #F6F4EE;          /* 水泥白 */
+  --entry: #FFFFFF;
+  --primary: #1C1F24;        /* 柏油黑 */
+  --secondary: #5E636B;
+  --tertiary: #D9D4C8;
+  --content: #2A2E35;
+  --code-bg: #EFECE4;
+  --border: #E3DFD5;
 }
 
 /* ---- 深色：品牌深藍底 ---- */
 :root[data-theme="dark"] {
-  --theme: #1E1F24;
-  --entry: #122E49;
+  --theme: #17191C;
+  --entry: #23262B;
   --primary: #F4F3EF;
-  --secondary: #9FB0C2;
-  --tertiary: #1F3B58;
-  --content: #D8DEE6;
-  --code-bg: #0A1A2C;
-  --border: #1E3A57;
+  --secondary: #A3A8AF;
+  --tertiary: #33373D;
+  --content: #DADDE1;
+  --code-bg: #1E2125;
+  --border: #33373D;
+  --accent-ink: #FF9B57;
+  --accent-hover: #FFB689;
 }
 
 /* 列表頁（首頁 / 評測列表）大背景 */
 .list {
-  background:
-    radial-gradient(1200px 500px at 80% -10%, var(--accent-soft), transparent 60%),
-    var(--brand-cream);
-}
-[data-theme="dark"] .list {
-  background:
-    radial-gradient(1200px 500px at 80% -10%, rgba(255, 107, 31, 0.08), transparent 60%),
-    var(--theme);
+  background: var(--theme);
 }
 
 /* ============================================================
@@ -126,32 +123,75 @@ h1, h2, h3, h4,
 /* ============================================================
    首頁 Hero（home-info）
    ============================================================ */
-.home-info .entry-header h1,
-.home-info .entry-header h2 {
-  font-size: 2.6rem;
-  line-height: 1.25;
-  background: linear-gradient(120deg, var(--primary) 60%, var(--accent));
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+/* 柏油路面 hero：深色底＋白字＋底部虛線標線（深淺模式都一樣） */
+.ride-hero.home-info {
+  position: relative;
+  margin: 0.5rem 0 1.2rem;
+  padding: 2.2rem 2rem 2.6rem;
+  border-radius: var(--radius);
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.03), transparent 40%),
+    var(--asphalt);
+  color: #F4F3EF;
+  overflow: hidden;
 }
-.home-info .entry-content {
-  font-size: 1.12rem;
-  color: var(--secondary);
+.ride-hero .entry-header h1 {
+  font-size: 2.4rem;
+  line-height: 1.25;
+  color: #FFFFFF;
+}
+.ride-hero .entry-content,
+.ride-hero .entry-content p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #D6D9DE;
   max-width: 38rem;
 }
-.home-info {
-  position: relative;
-  padding-bottom: 0.5rem;
+.ride-lane {
+  position: absolute;
+  left: 0; right: 0; bottom: 1rem;
+  height: 5px;
+  background: repeating-linear-gradient(90deg, var(--lane) 0 42px, transparent 42px 70px);
+  opacity: 0.9;
 }
-.home-info::after {
-  content: "";
-  display: block;
-  width: 60px;
-  height: 4px;
-  margin-top: 1.4rem;
-  border-radius: 4px;
-  background: var(--accent);
+
+/* 品類入口卡 */
+.ride-tiles {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.75rem;
+  margin: 0 0 1.6rem;
+}
+.ride-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.95rem 0.9rem;
+  background: var(--entry);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--accent);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.ride-tile:hover,
+.ride-tile:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-top-color: var(--lane);
+}
+.ride-tile-icon { font-size: 1.6rem; line-height: 1; }
+.ride-tile-name { font-weight: 700; color: var(--primary); font-size: 1.02rem; }
+.ride-tile-hint { font-size: 0.85rem; color: var(--secondary); line-height: 1.45; }
+.ride-latest {
+  font-size: 1.15rem;
+  margin: 0 0 0.8rem;
+  color: var(--secondary);
+  letter-spacing: 0.05em;
+}
+@media (max-width: 768px) {
+  .ride-tiles { grid-template-columns: repeat(2, 1fr); }
+  .ride-tile:last-child { grid-column: span 2; }
 }
 
 /* ============================================================
@@ -224,7 +264,7 @@ details.toc {
    ============================================================ */
 .post-content a:not(.anchor),
 .md-content a:not(.anchor) {
-  color: var(--accent);
+  color: var(--accent-ink);
   text-decoration-color: var(--accent-ring);
   text-decoration-thickness: 2px;
   transition: color 0.15s ease, text-decoration-color 0.15s ease;
@@ -280,15 +320,15 @@ details.toc {
 }
 .post-content table th,
 .md-content table th {
-  background: var(--brand-navy);
-  color: var(--brand-cream);
+  background: var(--asphalt);
+  color: #F4F3EF;
   font-family: var(--font-display);
   font-weight: 600;
   border-color: rgba(255, 255, 255, 0.08);
 }
 [data-theme="dark"] .post-content table th,
 [data-theme="dark"] .md-content table th {
-  background: #0A1A2C;
+  background: #2C3036;
 }
 .post-content table td,
 .md-content table td {
@@ -335,7 +375,7 @@ details.toc {
 
 /* 行內 code 帶一點暖橘 */
 .post-content code {
-  color: var(--accent-hover);
+  color: var(--accent-ink);
   background: var(--accent-soft);
 }
 [data-theme="dark"] .post-content code {
@@ -383,9 +423,9 @@ details.toc {
    響應式微調
    ============================================================ */
 @media (max-width: 640px) {
-  .home-info .entry-header h1,
-  .home-info .entry-header h2 {
-    font-size: 2rem;
+  .ride-hero.home-info { padding: 1.6rem 1.3rem 2.3rem; }
+  .ride-hero .entry-header h1 {
+    font-size: 1.9rem;
   }
   .post-title {
     font-size: 30px;

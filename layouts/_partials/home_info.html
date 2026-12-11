@@ -1,0 +1,25 @@
+{{- /* RideSpec 方案 C（2026-12-11）：柏油路 hero ＋ 品類入口卡。覆寫 PaperMod home_info。 */ -}}
+{{- with site.Params.homeInfoParams }}
+<article class="first-entry home-info ride-hero">
+    <header class="entry-header">
+        <h1>{{ .Title | markdownify }}</h1>
+    </header>
+    <div class="entry-content md-content">
+        {{ $opts := dict "display" "block" }}
+        {{ .Content | $.Page.RenderString $opts }}
+    </div>
+    <div class="ride-lane" aria-hidden="true"></div>
+</article>
+{{- end }}
+{{- with site.Params.rideTiles }}
+<nav class="ride-tiles" aria-label="依配件類別瀏覽">
+  {{- range . }}
+  <a class="ride-tile" href="{{ .url | relLangURL }}">
+    <span class="ride-tile-icon" aria-hidden="true">{{ .icon }}</span>
+    <span class="ride-tile-name">{{ .name }}</span>
+    <span class="ride-tile-hint">{{ .hint }}</span>
+  </a>
+  {{- end }}
+</nav>
+<h2 class="ride-latest">最新整理</h2>
+{{- end -}}

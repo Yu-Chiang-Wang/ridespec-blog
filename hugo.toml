@@ -20,6 +20,7 @@ googleAnalytics = "G-T9NWRL18P0"
   ShowToc = true
   TocOpen = false
   ShowAuthor = true
+  defaultTheme = "light"   # 2026-12-11 方案 C：預設淺色戶外風，保留切換
   DateFormat = "2006 年 1 月 2 日"
 
   # Email 訂閱（Supabase）：留空＝頁尾不顯示訂閱區
@@ -40,6 +41,33 @@ googleAnalytics = "G-T9NWRL18P0"
   [params.homeInfoParams]
     Title = "RideSpec 騎規 🛵"
     Content = "對講耳機能不能跟朋友不同牌子的連？手機架會不會把 iPhone 鏡頭震壞？行車記錄器的檔案怎麼打開？騎車會遇到的配件問題，買之前先來這裡查——每個答案都附官方來源。"
+
+  # 首頁品類入口（方案 C）：hint 只寫文章實際回答的問題
+  [[params.rideTiles]]
+    name = "對講耳機"
+    icon = "🎧"
+    hint = "不同牌子能不能互通對講？"
+    url = "/categories/藍牙耳機/"
+  [[params.rideTiles]]
+    name = "行車記錄器"
+    icon = "📹"
+    hint = "TS、MP4 錄影檔差在哪？"
+    url = "/categories/行車記錄器/"
+  [[params.rideTiles]]
+    name = "手機架"
+    icon = "📱"
+    hint = "會不會震壞 iPhone 鏡頭？"
+    url = "/categories/手機架/"
+  [[params.rideTiles]]
+    name = "充電座"
+    icon = "🔌"
+    hint = "36W 是單孔還是雙孔加總？"
+    url = "/categories/充電/"
+  [[params.rideTiles]]
+    name = "胎壓偵測"
+    icon = "🛞"
+    hint = "胎內式、胎外式怎麼選？"
+    url = "/categories/胎壓偵測器/"
 
 [menu]
   [[menu.main]]
