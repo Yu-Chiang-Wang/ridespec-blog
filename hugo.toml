@@ -1,6 +1,6 @@
 baseURL = "https://moto.yu-chiang.me/"
 languageCode = "zh-tw"
-title = "RideSpec｜騎規・機車騎士配件規格整理"
+title = "RideSpec 騎規｜機車配件買前先查"
 theme = "PaperMod"
 defaultContentLanguage = "zh-tw"
 enableRobotsTXT = true
@@ -20,6 +20,7 @@ googleAnalytics = "G-T9NWRL18P0"
   ShowToc = true
   TocOpen = false
   ShowAuthor = true
+  DateFormat = "2006 年 1 月 2 日"
 
   # Email 訂閱（Supabase）：留空＝頁尾不顯示訂閱區
   supabaseUrl = ""
@@ -33,28 +34,44 @@ googleAnalytics = "G-T9NWRL18P0"
     safari_pinned_tab = "/favicon.svg"
 
   [params.label]
+    text = "RideSpec 騎規"
     iconSVG = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="32" height="32"><rect width="256" height="256" rx="40" fill="#1E1F24"/><text x="128" y="128" dy=".35em" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="160" font-weight="700" fill="#E8772E">R</text></svg>'''
 
   [params.homeInfoParams]
-    Title = "RideSpec 騎規 🏍️"
-    Content = "藍牙耳機跨品牌對講、行車記錄器規格、手機架相容車種——只整理官方資料，不寫實測心得。"
+    Title = "RideSpec 騎規 🛵"
+    Content = "對講耳機能不能跟朋友不同牌子的連？手機架會不會把 iPhone 鏡頭震壞？行車記錄器的檔案怎麼打開？騎車會遇到的配件問題，買之前先來這裡查——每個答案都附官方來源。"
 
 [menu]
+  [[menu.main]]
+    identifier = "intercom"
+    name = "對講耳機"
+    url = "/categories/藍牙耳機/"
+    weight = 10
+  [[menu.main]]
+    identifier = "dashcam"
+    name = "行車記錄器"
+    url = "/categories/行車記錄器/"
+    weight = 20
+  [[menu.main]]
+    identifier = "mount"
+    name = "手機架"
+    url = "/categories/手機架/"
+    weight = 30
+  [[menu.main]]
+    identifier = "charger"
+    name = "充電"
+    url = "/categories/充電/"
+    weight = 40
+  [[menu.main]]
+    identifier = "tpms"
+    name = "胎壓"
+    url = "/categories/胎壓偵測器/"
+    weight = 50
   [[menu.main]]
     identifier = "about"
     name = "關於"
     url = "/about/"
-    weight = 10
-  [[menu.main]]
-    identifier = "author"
-    name = "作者"
-    url = "/author/"
-    weight = 15
-  [[menu.main]]
-    identifier = "posts"
-    name = "文章"
-    url = "/posts/"
-    weight = 20
+    weight = 90
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]
