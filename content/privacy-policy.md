@@ -2,7 +2,7 @@
 date = '2026-11-29T00:00:00+08:00'
 draft = false
 title = '隱私權政策'
-description = 'RideSpec 隱私權政策：說明本網站如何使用 Google Analytics、Cookie，以及第三方連結的處理方式。'
+description = '騎士說明書隱私權政策：說明本網站如何使用 Google Analytics、Cookie，以及第三方連結的處理方式。'
 +++
 
 *最後更新：2026-11-29*
@@ -11,7 +11,7 @@ description = 'RideSpec 隱私權政策：說明本網站如何使用 Google Ana
 
 ## 1. 資料蒐集
 
-本網站（moto.yu-chiang.me，以下稱「RideSpec」）使用 **Google Analytics 4（GA4）** 蒐集匿名訪客統計資料，包含頁面瀏覽、停留時間、流量來源、裝置類型與大致地理位置（城市層級）。
+本網站（moto.yu-chiang.me，以下稱「騎士說明書」）使用 **Google Analytics 4（GA4）** 蒐集匿名訪客統計資料，包含頁面瀏覽、停留時間、流量來源、裝置類型與大致地理位置（城市層級）。
 
 以上資料**不包含個人識別資訊**，僅用於了解流量來源並改善內容。
 
@@ -25,7 +25,7 @@ description = 'RideSpec 隱私權政策：說明本網站如何使用 Google Ana
 
 ## 3. 第三方連結
 
-本網站含有蝦皮（Shopee）等第三方平台的連結。點擊後你將進入第三方網站，該網站有其獨立的隱私權政策，RideSpec 不負責其內容或資料處理方式。
+本網站含有蝦皮（Shopee）等第三方平台的連結。點擊後你將進入第三方網站，該網站有其獨立的隱私權政策，騎士說明書不負責其內容或資料處理方式。
 
 關於分潤連結的說明請看：[分潤連結揭露聲明](/affiliate-disclosure/)
 

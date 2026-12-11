@@ -2,6 +2,6 @@
 title: "Links"
 layout: "links"
 url: "/links/"
-summary: "RideSpec 所有連結集中頁"
+summary: "騎士說明書所有連結集中頁"
 draft: false
 ---

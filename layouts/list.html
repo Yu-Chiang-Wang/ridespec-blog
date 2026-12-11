@@ -81,7 +81,7 @@
   </header>
   {{- if (ne (.Param "hideSummary") true) }}
   <div class="entry-content">
-    {{- /* RideSpec：卡片摘要優先用 description，避免首頁卡片第一行是分潤聲明（聲明仍在文章頂部） */}}
+    {{- /* 騎士說明書：卡片摘要優先用 description，避免首頁卡片第一行是分潤聲明（聲明仍在文章頂部） */}}
     {{- with .Description }}
     <p>{{ . | plainify | htmlUnescape }}</p>
     {{- else }}
