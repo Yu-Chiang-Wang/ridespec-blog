@@ -49,15 +49,16 @@ categories = ['後箱']
 | 箱體重量 | 3 公斤（含底座） | — | 3.6 公斤 | 4.6 公斤 | 3.98 公斤 | 4.7 公斤 |
 | 底座系統 | MONOLOCK（附通用型底座） | MONOLOCK（附通用型底座） | MONOLOCK（附通用型底座） | MONOLOCK（附通用型底座） | 附 SHAD 底座；官方寫多數車款需另購專用「Top Master」安裝套件 | 同左 |
 | 台灣官網定價（會變動） | NT$2,750 | NT$2,500 | NT$4,750 | NT$6,500 | — | — |
+| 2026-12-15 蝦皮售價（會變動） | — | — | NT$4,750 | NT$6,500 | NT$2,800 | NT$3,600（CARBON 花紋蓋版） |
 | 購買連結 | — | — | — | — | — | — |
 | 來源 | [GIVI 台灣總代理](https://givi.com.tw/product/b270n2b-%E5%BE%8C%E7%AE%B1-27%E5%85%AC%E5%8D%87/) | [GIVI 台灣總代理](https://givi.com.tw/product/k30n/) | [GIVI 台灣總代理](https://givi.com.tw/product/b37n/) | [GIVI 台灣總代理](https://givi.com.tw/product/b47nml/) | [SHAD 官網](https://www.shad.es/en/motorcycle-cases/top-cases-motorcycle-cases/top-case-sh34-carbon/) | [SHAD 官網](https://www.shad.es/en/motorcycle-cases/top-cases-motorcycle-cases/top-case-sh39-black/) |
 
-<!-- 待使用者產生分潤連結：GIVI B270N2B https://shopee.tw/product/412759341/28621631467 ，Sub_id1=moto、Sub_id2=topcase -->
-<!-- 待使用者產生分潤連結：K30N（GIVI 台灣總代理蝦皮賣場 https://shopee.tw/givi_taiwan 內搜尋 K30N），Sub_id1=moto、Sub_id2=topcase -->
-<!-- 待使用者產生分潤連結：GIVI B37N https://shopee.tw/product/412759341/14835556684 ，Sub_id1=moto、Sub_id2=topcase -->
-<!-- 待使用者產生分潤連結：GIVI B47NML https://shopee.tw/product/412759341/17403695624 ，Sub_id1=moto、Sub_id2=topcase -->
-<!-- 待使用者產生分潤連結：SHAD SH34、SH39（台灣總代理／授權賣場待批量匯出後確認），Sub_id1=moto、Sub_id2=topcase -->
-<!-- 以上蝦皮商品網址取自 GIVI 台灣總代理官網各產品頁的「蝦皮購買」按鈕（2026-12-15）。 -->
+<!-- 2026-12-15 批量匯出（Affiliate/08_tracking/shopee-bulk-export-niche-moto-topcase-20261215.csv）：所有後箱本體皆 1%，依規則改挑品牌官方旗艦店／台灣總代理。 -->
+<!-- 待使用者產生分潤連結：GIVI B37N https://shopee.tw/product/412759341/15135655786 （GIVI TAIWAN 官方旗艦店，1%），Sub_id1=moto、Sub_id2=topcase -->
+<!-- 待使用者產生分潤連結：GIVI B47NML https://shopee.tw/product/412759341/17403695624 （GIVI TAIWAN 官方旗艦店，1%），Sub_id1=moto、Sub_id2=topcase -->
+<!-- 待使用者產生分潤連結：SHAD SH34 https://shopee.tw/product/93940033/1605624258 （摩斯達有限公司＝賣場自稱台灣總代理，銷量 240，1%），Sub_id1=moto、Sub_id2=topcase -->
+<!-- 待使用者產生分潤連結：SHAD SH39 CARBON 花紋蓋 https://shopee.tw/product/93940033/1605836145 （摩斯達有限公司，銷量 253，1%），Sub_id1=moto、Sub_id2=topcase -->
+<!-- B270N2B、K30N：匯出裡沒有後箱本體（只有他牌配件或無關商品）→ 不放連結。 -->
 <!-- SHAD ECE 22.06 對照表欄：原表以圖示呈現，SH34、SH39 兩列的圖示檔名／替代文字皆為 flip-up_helmet_size_XL（2026-12-15 查證）。 -->
 <!-- K30N：GIVI 台灣總代理官網產品標籤為 KAPPA，頁面標題只寫「K30N 後箱」，故表頭不冠品牌。 -->
 <!-- B37N 尺寸：官方規格寫 330mm x 440mm x 495mm (長x寬x高)，與 B47NML 的長寬高順序看起來不同，照原文引用、不自行換算。 -->
@@ -106,5 +107,6 @@ GIVI 台灣總代理官網寫，這幾款附「通用型底座，可安裝於平
 - GIVI 台灣總代理：[B270N2B 後箱 27公升](https://givi.com.tw/product/b270n2b-%E5%BE%8C%E7%AE%B1-27%E5%85%AC%E5%8D%87/)、[K30N 後箱 30公升](https://givi.com.tw/product/k30n/)、[B37N 後箱 37公升](https://givi.com.tw/product/b37n/)、[B47NML 後箱 47公升](https://givi.com.tw/product/b47nml/)
 - SHAD 官網：[TOP CASE SH34 CARBON](https://www.shad.es/en/motorcycle-cases/top-cases-motorcycle-cases/top-case-sh34-carbon/)、[TOP CASE SH39 BLACK](https://www.shad.es/en/motorcycle-cases/top-cases-motorcycle-cases/top-case-sh39-black/)、[Table Capacity of cases（ECE 22.06 安全帽對照表）](https://www.shad.es/en/table-capacity-of-cases/)
 - 定價：GIVI 台灣總代理官網標示定價，實際售價以賣場為準
+- 蝦皮售價：蝦皮聯盟批量匯出（2026-12-15），實際售價以賣場為準
 
 以上資料查證日期：2026-12-15。
