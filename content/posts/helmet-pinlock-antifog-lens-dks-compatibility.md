@@ -13,7 +13,7 @@ categories = ['安全帽配件']
 
 <!-- 寫作規則：規格只引官方來源並附連結；不寫「最佳」斷言；不標星等；不宣稱實測；品牌行銷說法標「品牌自稱」。
      安全帽相關：只整理防霧片的規格與相容資訊，不比較安全帽防護效果、不寫「比較安全」。
-     Sub_id1=moto、Sub_id2=pinlock。目前 affiliate-link-library 沒有防霧片連結，購買連結待補。 -->
+     Sub_id1=moto、Sub_id2=pinlock。2026-12-17 補 2 條手組連結（M013–M014）。 -->
 
 **先講結論**：
 
@@ -59,7 +59,18 @@ Pinlock 官網的技術說明寫，防霧靠兩個原理：
 | HJC | RPHA-71 | DKS468 | [Pinlock｜HJC](https://pinlock.com/brands/HJC) |
 | HJC | RPHA-72 | DKS642 | [Pinlock｜HJC](https://pinlock.com/brands/HJC) |
 
-<!-- 待使用者產生分潤連結：Pinlock 防霧片（依 DKS 分款）；需先從蝦皮聯盟後台批量匯出「Pinlock 防霧片」，優先帽廠官方店／台灣總代理，Sub_id1=moto、Sub_id2=pinlock。 -->
+**蝦皮上標示對應帽款的商品**（2026-12-17 查詢，售價會變動）：
+
+| 對應帽款（賣場標示） | Pinlock 官網列出的 DKS | 2026-12-17 蝦皮售價 | 購買連結 |
+|---|---|---|---|
+| SHOEI X-15、Z-8、CWR-F2 鏡片（賣場標題寫 DKS304） | DKS304 | NT$1,050 | [蝦皮（Moto壞 二輪人身部品）](https://s.shopee.tw/an_redir?origin_link=https%3A%2F%2Fshopee.tw%2Fproduct%2F2214568%2F14996974448&affiliate_id=16336070025&sub_id=moto-pinlock---) |
+| LS2 OF618 Verso II 專用 | DKS613 | NT$550 | [蝦皮（淘帽屋安全帽專賣店）](https://s.shopee.tw/an_redir?origin_link=https%3A%2F%2Fshopee.tw%2Fproduct%2F18059852%2F55115053457&affiliate_id=16336070025&sub_id=moto-pinlock---) |
+
+這兩個賣場都不是 Pinlock 官方，是否為原廠品以賣場說明為準；下單前建議先向賣家確認 DKS 編號和自己的帽款。表上其他 DKS 在查詢日沒有找到標示清楚的對應商品，所以沒有放連結。
+
+<!-- 2026-12-17 批量匯出（Affiliate/08_tracking/shopee-bulk-export-niche-moto-pinlock-20261217.csv）；使用者裁示連結一律自己手組，Sub_id1=moto、Sub_id2=pinlock（M013–M014）。抽驗 M013 第一跳 utm_content=moto-pinlock---。
+     排除：小梁部品 19%（標題自寫「副廠」）、青青優選 40%／QM車品 18%（非安全帽專賣、未標 DKS、疑非原廠）、安全屋 SHOEI CJ-2（J-Cruise II 對應 CJ-2 無官方來源可核）。
+     DKS304：Moto壞 1%、銷量 163（匯出中唯一標明 DKS304 且非副廠）。Verso II：淘帽屋 15%、銷量 0；林森同品為多選項零件賣場 1%，依分潤率選淘帽屋。 -->
 
 幾點注意：
 
